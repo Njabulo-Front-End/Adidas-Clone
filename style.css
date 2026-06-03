@@ -1,0 +1,854 @@
+@import url('https://fonts.googleapis.com/css2?family=Elms+Sans:ital,wght@0,100..900;1,100..900&family=Libre+Baskerville:ital,wght@0,400..700;1,400..700&family=Titan+One&display=swap');
+
+
+*{
+    margin: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Elms Sans", sans-serif;
+  font-weight: 400;
+}
+
+h1 {
+    font-weight: bold;
+    font-size: clamp (30px, 1vw, 40px);
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+.announcement {
+    background-color: black;
+    padding: 10px;
+    color: white;
+    text-align: center;
+
+}
+
+.announcement a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.announcement a:hover {
+    cursor: pointer;
+    text-decoration: underline;
+}
+
+.pre-nav ul {
+    display: flex;
+    justify-content: flex-end;
+    gap: 20px;
+    list-style: none;
+    margin: 10px;
+    padding-right: 50px;
+}
+
+.pre-nav a {
+    text-decoration: none;
+    color: black;
+    font-size: 12px;
+}
+
+.pre-nav a:hover {
+    cursor: pointer;
+    text-decoration: underline;
+}
+
+.headernav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: white;
+}
+
+.headernav img {
+    width: 100px;
+    display: flex;
+    align-items: flex-start;
+}
+
+.nav-cat {
+    display: flex;
+    gap: 2em;
+    margin-left: 8em;
+    margin-right: 8em;
+}
+
+.nav-cat a {
+    text-decoration: none;
+    color: black;
+    font-size: 15px;
+}
+
+.nav-cat a:hover {
+    text-decoration: underline;
+}
+
+.nav-cat a:nth-child(1),
+.nav-cat a:nth-child(2),
+.nav-cat a:nth-child(3),
+.nav-cat a:nth-child(4),
+.nav-cat a:nth-child(5) {
+    font-weight: bold;
+}
+
+.nav-cat a:nth-child(8) {
+    font-weight: bolder;
+    color: rgb(136, 6, 6);
+}
+
+.nav-icons {
+    display: flex;
+    align-items: center;
+    padding-right: 2em;
+    gap: 1em;
+}
+
+.nav-icons img {
+    width: 25px;
+}
+
+.searchbar {
+    position: relative;
+    display: flex;
+    align-items: center;
+    
+}
+
+.searchbar img {
+    position: absolute;
+    
+}
+
+.searchbar input {
+    border-color: black;
+    border: none;
+    background-color: #8d8d7d83;
+    width: 200px;
+    height: 30px;
+    padding-left: 30px;
+}
+
+/* ---------- MARATHON & SHOWCASE SECTION -----------*/
+
+.marathon, 
+.showcase {
+    display: flex;
+    position: relative;
+    align-items: center;
+    margin-bottom: 5em;
+}
+
+.marathon img,
+.showcase img {
+    width: 100%;
+}
+
+.marathon img:last-of-type,
+.showcase img:last-of-type {
+    display: none;
+}
+
+
+.section-intro-box {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    color: white;
+    gap: 10px;
+    margin-left: 1em;
+    margin-top: 10em;
+}
+
+.section-intro-box button {
+    border: 1px solid black;
+    background-color: white;
+    color: black;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    padding: 10px 20px;
+    width: fit-content;
+    margin-top: 1em;
+    font-size: 12px;
+    box-shadow: 4px 4px 0px white;
+}
+
+.section-intro-box img{
+    width: 24px;
+    margin-left: 30px;
+}
+
+/* ---------- FOOTBALL SECTION -----------*/
+
+.footballcards-box {
+    display: flex;
+    gap: 1em;
+    margin-left: 1em;
+    margin-bottom: 5em;
+}
+
+.footballcard {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 500px;
+    gap: 10px;
+}
+
+.footballcard p {
+    font-size: clamp(8px, 1vw, 12px);
+}
+
+.footballcard h6 {
+    font-weight: bolder;
+}
+
+.footballcard a {
+    color: black;
+}
+
+.section-intro {
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+    margin-left: 1em;
+    margin-bottom: 2em;
+}
+
+.footballcard img {
+    width: 100%;
+}
+
+/* ---------- SHOPPING FOR SECTION -----------*/
+
+.shoppingfor-box {
+    display: flex;
+    justify-content: center;
+    gap: 3em;
+    margin: 1em;
+}
+
+.shoppingcards {
+    display: flex;
+    position: relative;
+    width:fit-content;
+    height: fit-content;
+}
+.shoppingfor-pic {
+    width: 100%;
+    height: 500px;
+    
+}
+
+.shoppingcards button {
+    position: absolute;
+
+    border: 1px solid black;
+    background-color: white;
+    color: black;
+    font-weight: bold;
+
+    display: flex;
+    align-items: center;
+
+    top: 25em;
+    left: 18em;
+    padding: 10px 20px;
+    width: fit-content;
+    font-size: 12px;
+}
+
+.shoppingcards button img{
+    width: 24px;
+    margin-left: 30px;
+}
+
+/* ---------- COMING SOON SECTION -----------*/
+
+.comingsoon-nav ul {
+    display: flex;
+    gap: 2em;
+    margin-top: 5em;
+}
+
+.comingsoon-nav li {
+    list-style: none;
+    border: 1px solid black;
+    background-color: white;
+    color: black;
+    justify-content: center;
+    padding: 10px 20px;
+    width: fit-content;
+}
+
+.comingsoon-nav li:first-child {
+    list-style: none;
+    border: 1px solid black;
+    background-color: black;
+    color: white;
+    justify-content: center;
+    padding: 10px 20px;
+    width: fit-content;
+}
+
+.comingsoon-cards-box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2em;
+    margin: 2em;
+}
+
+.comingsoon-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1em;
+    width: 300px;
+}
+
+.comingsoon-card h6 {
+    font-size: 14px;
+}
+
+.comingsoon-card p:last-of-type{
+    font-size: 12px;
+    color: rgba(56, 55, 55, 0.637);
+}
+
+/* ---------- WHATS HOT SECTION -----------*/
+
+.whatshot {
+    margin-top: 5em;
+}
+
+.whatshot h1 {
+    margin-left: 1em;
+}
+
+.whatshot-cards-box {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 2em;
+    margin: 2em;
+}
+
+.whatshot-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    width: 300px;
+    gap: 10px;
+}
+
+.whatshot-card img {
+    width: 100%;
+    height: 400px;
+}
+
+.whatshot-card h6 {
+    font-size: 14px;
+}
+
+.whatshot-card p {
+    font-size: 13px;
+}
+
+.whatshot-card p:nth-child(2) {
+    font-size: 13px;
+}
+
+.whatshot-card a {
+    font-weight: bold;
+    color: black;
+}
+
+/* ---------- MEMBERSHIP SECTION -----------*/
+
+.membership {
+    background-color: rgb(224, 210, 3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2em;
+    height: 300px;
+    padding-bottom: 2em;
+}
+
+.membership button {
+    border: 1px solid black;
+    background-color: black;
+    color: white;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    padding: 10px 20px;
+    width: fit-content;
+    font-size: 12px;
+    box-shadow: 4px 4px 0px white;
+}
+
+.membership img{
+    width: 24px;
+    margin-left: 30px;
+    filter: invert(100%);
+}
+
+/* ---------- FOOTER SECTION -----------*/
+
+.footernavs-box {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 6em;
+
+    background-color: black;
+    padding: 4em;
+    margin-top: 2em;
+}
+
+.footernav {
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+
+    color: white;
+    font-size: 18px;
+}
+
+
+.footernav h6 img {
+    display: none;
+
+}
+
+.footernav a {
+    font-size: 13px;
+    color: white;
+    text-decoration: none;
+}
+
+.footernav imG {
+    filter: invert(100%);
+    width: 25PX;
+}
+
+.footernav a:hover {
+    text-decoration: underline;
+}
+
+.closingnav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: black;
+    color: rgba(255, 255, 255, 0.527);
+    font-size: 12px;
+    padding-bottom: 3em;
+    padding-top: 3em;
+}
+
+.closingnav a {
+    color: rgba(255, 255, 255, 0.527);
+    text-decoration: none;
+}
+
+.closingnav a:hover {
+    text-decoration: underline;
+    color: white;
+}
+
+@media (max-width: 600px) {
+    
+.announcement {
+    background-color: black;
+    padding: 10px;
+    color: white;
+    text-align: center;
+
+}
+
+.announcement a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 12px;
+}
+
+.announcement a:hover {
+    cursor: pointer;
+    text-decoration: underline;
+}
+
+.pre-nav ul {
+    display: none;
+}
+
+.headernav {
+    display: flex;
+    align-items: center;
+    background-color: white;
+}
+
+.headernav img {
+    width: 80px;
+    display: flex;
+    align-items: flex-start;
+    margin-left: auto;
+}
+
+.nav-cat {
+    display: none;
+}
+
+.nav-icons {
+    display: flex;
+    justify-self: flex-end;
+    align-items: flex-end;
+    padding-right: 2em;
+    gap: 1em;
+}
+
+.nav-icons img {
+    width: 25px;
+}
+
+.searchbar {
+    display: none;  
+}
+
+/* ---------- MARATHON & SHOWCASE SECTION -----------*/
+
+.marathon, 
+.showcase {
+    display: flex;
+    position: relative;
+    align-items: center;
+    margin-bottom: 5em;
+}
+
+.marathon img:last-of-type,
+.showcase img:last-of-type {
+    display: flex;
+    width: 100%;
+}
+
+.marathon img:first-of-type,
+.showcase img:first-of-type {
+    display: none;
+}
+
+.section-intro-box {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    color: white;
+    gap: 10px;
+    margin-left: 1em;
+    margin-top: 10em;
+}
+
+.section-intro-box h1 {
+    font-size: 30px;
+}
+
+.section-intro-box button {
+    border: 1px solid black;
+    background-color: white;
+    color: black;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    padding: 10px 20px;
+    width: fit-content;
+    margin-top: 1em;
+    font-size: 12px;
+    box-shadow: 4px 4px 0px white;
+}
+
+.section-intro-box img{
+    width: 24px;
+    margin-left: 30px;
+}
+
+/* ---------- FOOTBALL SECTION -----------*/
+
+.footballcards-box {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    gap: 1em;
+    padding-left: 1em;
+}
+
+.footballcard {
+    display: flex;
+    flex: 0 0 60%;
+    scroll-snap-align: start;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1em;
+    gap: 10px;
+}
+
+.footballcard p {
+    font-size: 12px;
+}
+
+.footballcard h6 {
+    font-weight: bolder;
+}
+
+.footballcard a {
+    color: black;
+}
+
+.section-intro p {
+    font-size: 14px;
+}
+
+/* ---------- SHOPPING FOR SECTION -----------*/
+
+.shoppingfor-box {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 2em;
+    
+}
+
+.shoppingcards {
+    display: flex;
+    position: relative;
+    width: 100%;
+
+}
+
+.shoppingfor-pic {
+    width: 100%;
+    object-fit: cover;
+    object-position: top;
+    height: 300px;
+}
+
+.shoppingcards button {
+    position: absolute;
+
+    border: 1px solid black;
+    background-color: white;
+    color: black;
+    font-weight: bold;
+
+    display: flex;
+    align-items: center;
+
+    top: 15em;
+    left: 15em;
+    padding: 9px 18px;
+    width: fit-content;
+    font-size: 12px;
+}
+
+.shoppingcards button img{
+    width: 24px;
+    margin-left: 30px;
+}
+
+/* ---------- COMING SOON SECTION -----------*/
+
+.comingsoon-nav ul {
+    display: flex;
+    gap: 2em;
+    margin-top: 5em;
+    overflow-x: auto;
+    margin-left: 1em;
+}
+
+.comingsoon-nav li {
+    display: flex;
+    border: 1px solid black;
+    background-color: white;
+    color: black;
+    text-wrap: none;
+    justify-content: center;
+    width: fit-content;
+    font-size: small;
+    margin-bottom: 1em;
+}
+
+.comingsoon-nav li:first-child {
+    list-style: none;
+    border: 1px solid black;
+    background-color: black;
+    color: white;
+    justify-content: center;
+    padding: 10px 20px;
+    width: fit-content;
+}
+
+.comingsoon-cards-box {
+    display: flex;
+    overflow-x: auto;
+    flex: 0 0 50%;
+    align-items: center;
+    justify-content: center;
+    gap: 1em;
+    
+}
+
+.comingsoon-card {
+    display: flex;
+    justify-content: center;
+    gap: 1em;
+    width: 200px;
+}
+
+/* ---------- WHATS HOT SECTION -----------*/
+
+.whatshot {
+    margin-top: 5em;
+}
+
+.whatshot h1 {
+    margin-left: 1em;
+}
+
+.whatshot-cards-box {
+    display: flex;
+    overflow-x: auto;
+    
+    gap: 1em;
+    scroll-snap-type: x mandatory;
+    scroll-padding-left: 1em;
+    align-items: flex-start;
+}
+
+.whatshot-card {
+    display: flex;
+    flex: 0 0 50%;
+    scroll-snap-align: start;
+    gap: 8px;
+}
+
+.whatshot-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    object-position: top;
+}
+
+.whatshot-card a {
+    font-size: 14px;
+    font-weight: bold;
+    color: black;
+}
+
+/* ---------- MEMBERSHIP SECTION -----------*/
+
+.membership {
+    background-color: rgb(224, 210, 3);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 2em;
+    height: 200px;
+    padding: 2em;
+}
+
+.membership button {
+    border: 1px solid black;
+    background-color: black;
+    color: white;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    padding: 10px 20px;
+    width: fit-content;
+    font-size: 12px;
+    box-shadow: 4px 4px 0px white;
+}
+
+.membership img{
+    width: 24px;
+    margin-left: 30px;
+    filter: invert(100%);
+}
+
+/* ---------- FOOTER SECTION -----------*/
+
+.footernavs-box {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1em;
+
+    background-color: black;
+    padding: 4em;
+    margin-top: 2em;
+}
+
+.footernav {
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+
+    color: white;
+    font-size: 18px;
+}
+
+.footernav a {
+    display: none;
+    font-size: 13px;
+    color: white;
+    text-decoration: none;
+}
+
+.footernav h6 img {
+    display: none;
+
+}
+
+.footernav h6 {
+    display: flex;
+    width: 300px;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.footernav img {
+    filter: invert(100%);
+}
+
+.footernav a:hover {
+    text-decoration: underline;
+}
+
+.closingnav {
+    display: none;
+    align-items: center;
+    justify-content: center;
+    background-color: black;
+    color: rgba(255, 255, 255, 0.527);
+    font-size: 12px;
+    padding-bottom: 3em;
+    padding-top: 3em;
+}   
+}
