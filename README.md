@@ -44,16 +44,8 @@ adidas-clone/
 * Responsive design principles
 * Organizing frontend project files
 
-
-📌 Future Improvements
-
-* Add animations and transitions
-* Improve mobile responsiveness
-* Add more interactive JavaScript features
-
 👤 Author
-
-Your Name: Njabulo Mudau
+Name: Njabulo Mudau
 GitHub: https://github.com/Njabulo-Front-End
 
 ⸻
